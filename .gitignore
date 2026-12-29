@@ -1,0 +1,6 @@
+# Runtime state & logs
+state.json
+*.log
+*.lock
+*.pid
+.DS_Store
